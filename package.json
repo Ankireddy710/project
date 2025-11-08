@@ -1,0 +1,17 @@
+{
+  "name": "project-bolt-sb1-wtdsngwl2",
+  "private": true,
+  "version": "1.0.0",
+  "workspaces": [
+    "project"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace=project",
+    "build": "npm run build --workspace=project",
+    "lint": "npm run lint --workspace=project",
+    "preview": "npm run preview --workspace=project",
+    "typecheck": "npm run typecheck --workspace=project"
+  }
+}
+
+
